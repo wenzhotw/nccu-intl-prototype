@@ -1,9 +1,12 @@
 # NCCU International: Study at National Chengchi University, Taipei
 
-> Prototype guide (not an official NCCU site) for international students considering National Chengchi University (NCCU), founded in 1927, in Taipei, Taiwan. Focus: nine fully English-taught degree programs, plus Mandarin study on the same campus. All facts link to official NCCU pages; last checked 2026-12-01. Student stories are short, attributed summaries of articles published by NCCU's Office of International Cooperation (oic.nccu.edu.tw), each linked to its source.
+> Prototype guide (not an official NCCU site) for international students considering National Chengchi University (NCCU), founded in 1927, in Taipei, Taiwan: Taiwan's leading university for the humanities and social sciences, and a center in East Asia for Sinology, Taiwan studies and international relations. Focus: nine fully English-taught degree programs, plus Mandarin study on the same campus. All facts link to official NCCU pages; last checked 2026-12-01. Student stories are short, attributed summaries of articles published by NCCU's Office of International Cooperation (oic.nccu.edu.tw), each linked to its source.
 
 ## Key facts
 - Nine fully English-taught degrees: one bachelor's, six master's, two doctorates (AY 115 official list)
+- Institute of International Relations, founded 1953 (iir.nccu.edu.tw); Graduate Institute of East Asian Studies, 1968, Taiwan's first graduate institute dedicated to China studies (eastasia.nccu.edu.tw)
+- Graduate Institutes of Taiwan History (first students 2004) and Taiwanese Literature (2005), plus a university-level Taiwan Studies Center
+- College of International Affairs: first full APSIA member in Greater China, April 2025 (nccu.edu.tw news, 28 April 2025)
 - 2027 Round 2 applications: 19 January to 4 March 2027; TIGP-SNHCC applies via Academia Sinica, 1 November 2026 to 1 February 2027
 - University-wide English minimum for English-taught programs: CEFR B1 (TOEFL, IELTS or TOEIC only); IMPIS requires B2
 - GCIT (Global Communication and Innovation Technology, est. February 2022) is fully English-taught; minimum 24 credits

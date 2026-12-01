@@ -735,6 +735,16 @@ a.pname:hover { color: var(--red); }
 .p-costs #cost table.money { min-width: 1040px; }
 .p-costs #cost table.money td:nth-child(6) { min-width: 150px; }
 
+/* Homepage hero: proof points under the lead */
+.hero .proofs { list-style: none; margin: 2.4rem 0 0; padding: 1.3rem 0 0; border-top: 1px solid rgba(255,255,255,.38); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px 30px; max-width: 76rem; }
+.hero .proofs li { font-size: .9rem; line-height: 1.45; color: rgba(255,255,255,.92); text-shadow: 0 1px 18px rgba(16,29,58,.6); }
+.hero .proofs b { display: block; font-family: var(--serif); font-size: 1.7rem; font-weight: 600; line-height: 1.05; color: var(--white); margin-bottom: .3rem; }
+.hero .proofs a { color: var(--white); text-decoration: underline; text-decoration-color: rgba(255,255,255,.5); text-underline-offset: 3px; }
+.hero .proofs a:hover { text-decoration-color: var(--white); }
+.p-home .hero .sub { max-width: 30em; }
+@media (max-width: 960px) { .hero .proofs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .hero .proofs { grid-template-columns: 1fr; gap: 12px; } .hero .proofs b { font-size: 1.35rem; } }
+
 /* Top disclaimer added for the public GitHub Pages copy */
 .proto-banner {
   background: var(--red);

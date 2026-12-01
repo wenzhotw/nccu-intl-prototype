@@ -95,6 +95,12 @@ Sources: the OIC statistics on partner universities and international students c
 - Homepage "Degrees taught entirely in English" grid shows all nine programs on the Cashier's Office AY 115 list in a 2-3-3 layout: ICI and IMBA as large featured cards; IMPIS, Asia-Pacific Studies (one card naming IMAS and IDAS, with a link to each) and IMICS; then IMES, GCIT and TIGP-SNHCC. Responsive: featured 2 → 1 columns, rows of three 3 → 2 → 1. IMES, GCIT and TIGP-SNHCC link to their sections on programs/index. A homepage ItemList JSON-LD lists the same nine in the same order. IACS (◎, bilingual) is not one of the nine.
 - Tuition: every program now shows its official AY 115 unit (per semester, per credit) plus an estimated total to graduate = base × standard semesters + credit fee × minimum credits, rounded to NT$1,000. Masters assume 4 semesters; ICI 8 semesters / 128 credits. IDAS and TIGP-SNHCC have no published standard length, so no total is estimated. JSON-LD offers carry the unit prices and, where estimated, the total.
 
+## Content pass 4, 2026-12-01: homepage positioning
+
+- Homepage lead, meta and og:description, JSON-LD (CollegeOrUniversity description, knowsAbout, subOrganization; WebSite and WebPage descriptions) and llms.txt now position NCCU as Taiwan's leading university for the humanities and social sciences and a center in East Asia for Sinology, Taiwan studies and international relations. "Leading" is the site's own description; no third-party ranking is cited.
+- Four proof points under the hero, each linked to an official nccu.edu.tw page: Institute of International Relations (1953, iir.nccu.edu.tw), Graduate Institute of East Asian Studies (1968, Taiwan's first for China studies, eastasia.nccu.edu.tw), Graduate Institutes of Taiwan History (2004) and Taiwanese Literature (2005) plus the Taiwan Studies Center, College of International Affairs (first full APSIA member in Greater China, 2025, nccu.edu.tw news). Centennial moved to the hero eyebrow ("Founded 1927") and the existing centennial strip.
+- Opening sentences of international-relations.html and taiwan-studies.html rewritten to match, with sources.
+
 ## Notes on v3
 
 - `life.html` is replaced by the `life/` section; all internal links now point there.
