@@ -289,22 +289,6 @@ These photos come from articles published by the NCCU Office of International Co
 - **Saved:** 800 × 600 px, 139,535 bytes
 - **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
 
-### story_anamika_impis.jpg
-
-- **Description (EN):** IMPIS student Anamika Gayatri at the College of International Affairs building
-- **Source page URL:** https://oic.nccu.edu.tw/Post/15797
-- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/940b537f-6c24-4e5e-8989-71123e3ab486.webp
-- **Saved:** 800 × 1421 px, 123,340 bytes
-- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
-
-### story_sofia_sandrim_imics.jpg
-
-- **Description (EN):** Portrait of IMICS alumna Sofia Sandrim
-- **Source page URL:** https://oic.nccu.edu.tw/Post/15447
-- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/33b8bc11-9fc2-4ed7-acde-4a7050b186c7.webp
-- **Saved:** 800 × 800 px, 50,690 bytes
-- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
-
 ### story_cherry_graduation.jpg
 
 - **Description (EN):** Cherry, NCCU computer science graduate from Myanmar, at graduation
@@ -396,3 +380,101 @@ Used with the project owner's go-ahead to use photos from nccu.edu.tw sites. Eac
 - **Direct image URL:** https://coi.nccu.edu.tw/upload/78/album/2750/cover.jpg
 - **Saved:** 1200 × 676 px, about 156 KB
 - **Rights:** NCCU College of Informatics.
+
+## People-card photos, 2026-12-01 (all cropped to 4:3, 800 × 600)
+
+### story_sofia_sandrim_graduation.jpg
+
+- **Description (EN):** IMICS alumna Sofia Sandrim in graduation cap and gown at the NCCU commencement (replaces the earlier circular portrait)
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15447
+- **Origin:** Supplied by the project owner (from NCCU OIC material for this story); cropped 4:3 around her face
+- **Saved:** 800 × 600 px, 71,545 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### story_anamika_impis_cia.jpg
+
+- **Description (EN):** IMPIS student Anamika Gayatri in front of the College of International Affairs lettering (landscape; replaces the earlier tall portrait)
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15797
+- **Origin:** Supplied by the project owner (landscape version of the OIC photo); cropped 4:3 with her on the left
+- **Saved:** 800 × 600 px, 51,398 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### story_angela_imas.jpg
+
+- **Description (EN):** IMAS student Angela at Zhengbin Fishing Harbor, Keelung
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15413
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/790bef50-562e-4d0f-b163-034a35ce4018.webp
+- **Saved:** 800 × 600 px, 74,844 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### story_nattamon_imas.jpg
+
+- **Description (EN):** IMAS student Nattamon Sirivattanayotin at a waterfall in Taiwan (photo provided by Nattamon to OIC)
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15726
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/d8206c33-505f-46e9-b7aa-0f20443bca7f.webp
+- **Saved:** 800 × 600 px, 90,699 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### story_ruth_imba.jpg
+
+- **Description (EN):** IMBA student Ruth Angelica on a lawn in front of a campus building
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15796
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/cd69d251-5d77-4aac-b024-43dec56a32ec.webp
+- **Saved:** 800 × 600 px, 115,470 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### story_regina_imics.jpg
+
+- **Description (EN):** IMICS student Regina with classmates after a group presentation
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15790
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/4dcc08df-71d3-4e4b-bb96-e29b66a38473.webp
+- **Saved:** 800 × 600 px, 79,837 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### story_utkarsh.jpg
+
+- **Description (EN):** Old street scene from the OIC article on Utkarsh Verma
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15797
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/53ecd9e6-c111-4460-b8eb-1c46435bd771.webp
+- **Saved:** 800 × 600 px, 99,896 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### story_rachel_tennis.jpg
+
+- **Description (EN):** NCCU women's tennis team with Rachel in the middle, 2025 northern regional tournament
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15567
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/6a007a8f-e444-4e60-8419-e709d1c6be26.webp
+- **Saved:** 800 × 600 px, 101,887 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### story_nadaam_slam.jpg
+
+- **Description (EN):** Nadaam hosting his last SLAM meeting (photo: Nadaam, via OIC)
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15567
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/691856b7-e7de-4240-9a91-5568a11d106d.webp
+- **Saved:** 800 × 600 px, 54,869 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### story_katherine_meighan.jpg
+
+- **Description (EN):** Ambassador Katherine Vanessa Meighan (photo credited in the OIC article to the Office of the President, ROC)
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15923
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/b4f3c7e0-70ca-460e-8f2f-053bf19e0cc0.webp
+- **Saved:** 800 × 600 px, 48,350 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### story_diaz_clc.jpg
+
+- **Description (EN):** Diaz on the day of his OIC interview
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15458
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/b83e10ae-0000-49ab-9fe4-5f0e45cad337.webp
+- **Saved:** 800 × 600 px, 76,864 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### story_jobjab_imba.jpg
+
+- **Description (EN):** IMBA student JobJab (left) at her first KTV session with IMBA friends
+- **Source page URL:** https://oic.nccu.edu.tw/Post/16145
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/e2d8c90e-f8b8-4088-b843-0ae0fb8c0e7d.webp
+- **Saved:** 800 × 600 px, 46,025 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
