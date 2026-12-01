@@ -15,7 +15,7 @@
   --main-night: #101D3A;
   --beige-50: #F7F5F3;
   --beige-100: #EDEAE6;
-  --muted: rgba(20, 35, 63, .64);
+  --muted: rgba(20, 35, 63, .78);
   --rule: rgba(20, 35, 63, .14);
 
   --serif: "Crimson Text", "Noto Serif TC", Georgia, "Times New Roman", serif;
@@ -30,7 +30,7 @@ html { font-size: 17px; scroll-behavior: smooth; -webkit-text-size-adjust: 100%;
 @media (min-width: 1600px) { html { font-size: 19px; } }
 body {
   margin: 0; background: var(--white); color: var(--ink);
-  font-family: var(--sans); font-weight: 300; line-height: 1.65;
+  font-family: var(--sans); font-weight: 400; line-height: 1.65;
   -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
 }
 img, svg { max-width: 100%; }
@@ -617,6 +617,104 @@ a.pname:hover { color: var(--red); }
 .photo--shade::after { background: linear-gradient(90deg, rgba(16,29,58,.62) 0%, rgba(16,29,58,.28) 55%, rgba(16,29,58,.05) 100%), linear-gradient(180deg, rgba(16,29,58,.30) 0%, rgba(16,29,58,.12) 34%, rgba(16,29,58,.84) 100%); }
 .tile .photo--shade::after { background: linear-gradient(180deg, rgba(16,29,58,.30) 0%, rgba(16,29,58,.10) 40%, rgba(16,29,58,.88) 100%); }
 .hero h1, .life-hero h1, .hero .sub, .life-hero .lede { text-shadow: 0 1px 30px rgba(16,29,58,.45); }
+
+
+/* ------------------------------------------------------------------
+   Content-optimisation pass, 2026-12-01
+   Readability (labels >= 12px, body 400), focus contrast,
+   mobile tables, people stories, new topic pages.
+------------------------------------------------------------------- */
+
+/* Small all-caps labels: never below 12px, calmer tracking */
+.photo figcaption, .photo .cap, .photo .cap, .tile .cap { font-size: max(12px, .64rem) !important; letter-spacing: .06em !important; text-transform: none !important; }
+.tv, .keyfacts dt, .route-body .deg, .tag, .ninetable .pabbr, .ninetable td[data-l]::before,
+.cal small, .quote cite, .site-foot h2, .nine dt, .tile-t small, thead th, caption, .crest, .foot-crest,
+.wordmark span, .meta, .crumbs, .keyfacts h2, .qa h3, .faq-group > h2, .centennial, .path .n {
+  font-size: max(12px, .72rem);
+  letter-spacing: .08em;
+}
+.wordmark span { letter-spacing: .1em; }
+.site-foot h2 { color: rgba(255,255,255,.86); }
+.nine dt { color: rgba(255,255,255,.9); }
+.twin .keyfacts + .keyfacts dt { color: rgba(255,255,255,.88); }
+.photo.v-b figcaption, .photo.v-e figcaption, .photo.v-b .cap, .photo.v-e .cap { color: #fff; }
+
+/* Focus ring: dark blue on light surfaces, white on dark surfaces (WCAG 1.4.11) */
+:focus-visible { outline: 3px solid var(--main); outline-offset: 3px; }
+.site-head :focus-visible, .site-foot :focus-visible, .hero :focus-visible, .nine :focus-visible,
+.cta :focus-visible, .photo--shade :focus-visible, .endcap > div + div :focus-visible,
+.twin .keyfacts + .keyfacts :focus-visible, .apply-go :focus-visible, .faq-head :focus-visible,
+.motto :focus-visible, .split-hero :focus-visible, .life-hero :focus-visible, .contact :focus-visible,
+.numcard--b :focus-visible, .alum:nth-child(3n+2) :focus-visible, .phase:nth-child(3) :focus-visible,
+.proto-banner :focus-visible, .people--dark :focus-visible { outline-color: #fff; }
+
+/* Tables: scroll inside their own box on small screens, with a visible hint */
+.prog-body > *, .wrap > *, .narrow > * { min-width: 0; }
+.table-scroll { max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch;
+  background:
+    linear-gradient(to right, #fff 30%, rgba(255,255,255,0)) left center / 40px 100% no-repeat local,
+    linear-gradient(to left, #fff 30%, rgba(255,255,255,0)) right center / 40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgba(20,35,63,.18), rgba(20,35,63,0)) left center / 14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgba(20,35,63,.18), rgba(20,35,63,0)) right center / 14px 100% no-repeat scroll; }
+.table-scroll:focus-visible { outline-offset: 2px; }
+.scroll-hint { display: none; font-size: 12px; letter-spacing: .04em; color: var(--muted); margin: .4rem 0 -.6rem; }
+@media (max-width: 760px) {
+  .scroll-hint { display: block; }
+  table.money { min-width: 640px; }
+  table.money td, table.money th { white-space: normal; }
+}
+
+/* Program index: tell linked rows from summary rows */
+.ninetable a.pname { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.ninetable a.pname::after { content: " →"; color: var(--red); text-decoration: none; display: inline-block; margin-left: .2em; }
+.ninetable a.pname--summary { text-decoration-style: dotted; }
+.ninetable a.pname--summary::after { content: " ↓"; }
+.legend { font-size: .86rem; color: var(--muted); margin: .4rem 0 1.2rem; }
+
+/* People: short attributed summaries from OIC articles */
+.people { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: clamp(18px, 2.4vw, 30px); margin: 1.6rem 0 0; padding: 0; list-style: none; }
+.person { border-top: 2px solid var(--main); padding-top: 16px; display: flex; flex-direction: column; gap: .6rem; }
+.person figure { margin: 0; aspect-ratio: 4 / 3; overflow: hidden; background: linear-gradient(135deg, var(--main), var(--main-deep)); }
+.person figure.tall { aspect-ratio: 3 / 4; }
+.person img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.person .who { font-family: var(--serif); font-size: 1.35rem; font-weight: 600; color: var(--main); line-height: 1.15; margin: 0; }
+.person .role { font-size: .86rem; color: var(--muted); margin: 0; }
+.person blockquote { margin: .2rem 0 0; padding: 0 0 0 14px; border-left: 2px solid var(--red); font-family: var(--serif); font-style: italic; font-size: 1.12rem; line-height: 1.4; color: var(--ink); }
+.person p { margin: 0; }
+.person .src { font-size: .8rem; color: var(--muted); margin-top: auto; }
+.person .src a { color: var(--muted); }
+.person .credit { font-size: 12px; color: var(--muted); }
+
+/* Wide activity strip (Chinese Language Center banner) */
+.strip { margin: 0; }
+.strip img { width: 100%; height: auto; display: block; }
+.strip figcaption { font-size: 12px; color: var(--muted); padding: 6px var(--pad) 0; }
+
+/* Inline photo inside a Q&A answer */
+.qa-photo { margin: 1.4rem 0 0; }
+.qa-photo img { width: 100%; max-height: 460px; object-fit: cover; display: block; }
+.qa-photo figcaption { font-size: 12px; color: var(--muted); margin-top: 6px; }
+
+/* Topic cards on home / programs index */
+.topics { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0; border-top: 1px solid var(--main); margin-top: 1.4rem; }
+.topic { display: block; padding: 22px 22px 26px 0; text-decoration: none; color: var(--ink); border-bottom: 1px solid var(--rule); }
+.topic h3 { font-size: 1.35rem; margin: 0 0 .4rem; }
+.topic p { margin: 0; font-size: .95rem; }
+.topic:hover h3 { color: var(--red); }
+
+/* Hero: tagline stays the visual lead, H1 carries the meaning */
+.hero .tagline { color: var(--white); font-family: var(--serif); font-size: clamp(4rem, 12.5vw, 12rem); font-weight: 600; line-height: .9; letter-spacing: -.025em; margin: 0 0 .22em; }
+.hero .tagline em { font-style: italic; }
+.hero .tagline em { font-weight: 400; }
+.hero h1.h1-sub { color: rgba(255,255,255,.96); font-family: var(--serif); font-size: clamp(1.5rem, 2.6vw, 2.4rem); font-weight: 600; line-height: 1.2; letter-spacing: 0; margin: 0 0 1rem; max-width: 24em; text-shadow: 0 1px 30px rgba(16,29,58,.45); }
+.hero .tagline { text-shadow: 0 1px 30px rgba(16,29,58,.45); }
+
+/* New topic pages (2026-12-01) */
+.clc-strip { margin: 0; }
+.clc-strip img { width: 100%; height: auto; max-height: 220px; object-fit: cover; display: block; }
+.clc-strip figcaption { font-size: 12px; color: var(--muted); padding: 6px var(--pad) 0; }
+.costs-head .eyebrow { margin-bottom: .6rem; }
+.qa .people + .src, .qa .qa-photo + .people { margin-top: 1.4rem; }
 
 /* Top disclaimer added for the public GitHub Pages copy */
 .proto-banner {

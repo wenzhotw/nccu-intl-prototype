@@ -29,6 +29,13 @@ Static HTML and CSS with one small vanilla JS file (mobile menu, photo fallback,
 | `life/campus-life.html` | Campus life at NCCU: clubs, English-taught courses, Mandarin, sport | FAQPage, Course, BreadcrumbList |
 | `life/living-in-taipei.html` | Living in Taipei as an NCCU student: transport, halal food, costs | FAQPage, Place, BreadcrumbList |
 | `life/alumni.html` | International alumni of NCCU: published stories | FAQPage, BreadcrumbList |
+| `mandarin.html` | Learn Mandarin at NCCU, Taipei: Chinese Language Center terms, fees and 2027 dates | FAQPage, Course (with offers and course instances), BreadcrumbList, WebPage |
+| `international-relations.html` | Study international relations and East Asian studies in English in Taipei | FAQPage, BreadcrumbList, WebPage |
+| `taiwan-studies.html` | Taiwan studies, China studies and Sinology in English at NCCU | FAQPage, BreadcrumbList, WebPage |
+| `english-taught-masters.html` | English-taught master's degrees in Taiwan at NCCU (2027 entry) | FAQPage, ItemList, BreadcrumbList, WebPage |
+| `why-nccu.html` | Why international students choose NCCU | FAQPage, BreadcrumbList, WebPage |
+
+Every page also carries a WebPage node with `dateModified` 2026-12-01.
 
 Other files: `assets/site.css`, `assets/site.js`, `llms.txt`, `robots.txt`, `sitemap.xml`. Every page has a canonical link plus `hreflang` for `en` and `x-default`.
 
@@ -39,7 +46,7 @@ Other files: `assets/site.css`, `assets/site.js`, `llms.txt`, `robots.txt`, `sit
 - Photos: every photo slot references a file in `assets/photos/` (see the table below) with `object-fit: cover`, descriptive `alt` text, a navy overlay where text sits on top, and a corner credit. The files are **not** in this ZIP: copy them in. Until a file is present, the script hides the broken image and a CI-coloured gradient shows instead.
 - Alumni cards use initials monograms, no photographs.
 - The line chart on `life/global-nccu.html` is inline SVG with a data table beneath it.
-- The quote slot on program pages is labelled "Placeholder quote — pending interview".
+- Program, life and topic pages carry "people" cards: short, attributed summaries of stories published by the NCCU Office of International Cooperation (oic.nccu.edu.tw, Category 274 e-newsletter and Category 284 OIC Connect). Quotation marks are used only where the article prints the words in English; every card links to its source article. No quotes are invented.
 
 ## Photo files expected in assets/photos/
 
@@ -63,50 +70,13 @@ Other files: `assets/site.css`, `assets/site.js`, `llms.txt`, `robots.txt`, `sit
 | `assets/photos/history.jpg` | Photo: 猫猫的日记本, CC BY-SA 3.0 | `life/global-nccu.html` |
 | `assets/photos/centennial.jpg` | Photo: NCCU | `life/global-nccu.html` |
 
-## Every [TO VERIFY] item in the build
+## Content pass, 2026-12-01: [TO VERIFY] items resolved
 
-Programs
-1. ICI: formal English program name (ICI vs ICIGS vs Bachelor of Arts in Global Studies). `programs/ici.html`
-2. ICI: language of instruction. Prospectus marks it fully English-taught; the college FAQ (2025-12-26) says Chinese-English dual track. `programs/ici.html`, `faq.html`
-3. ICI: graduation credits (128 appears on a curriculum map but was not confirmed, so no number is shown). `programs/ici.html`
-4. ICI: annual intake of 10 domestic and 40 international students in the college FAQ, versus a Round 1 quota of 30. `programs/ici.html`
-5. IMBA: "104 exchange partners in 36 countries" on the admissions site looks dated. `programs/imba.html`
-6. IMPIS: track names (ICD / ISM in the intro PDF versus other labels on the admissions site). `programs/impis.html`
-7. IMPIS: whether it opens in 2027 Round 2. `programs/impis.html`, `faq.html`, `programs/index.html`
-8. IMPIS: 2027 English requirement (2022 page scores are not shown as the standard). `programs/impis.html`, `apply.html`, `programs/index.html`
-9. IMPIS: AY 115 tuition (not listed separately in the sources reviewed). `programs/impis.html`, `costs.html`, `programs/index.html`
-10. IMPIS: "about 20 international students a year" from a 2022 page. `programs/impis.html`
-11. IMES: tuition rate (assumed College of Social Sciences graduate rate). `costs.html`, `programs/index.html`
-12. IMES: track names (2023 regulations used; pending program confirmation). `programs/index.html`
-13. IDAS: tuition rate (assumed College of Social Sciences graduate rate). `programs/asia-pacific.html`, `costs.html`, `programs/index.html`
-14. GCIT: whether the 24-credit minimum for AY 112 entrants applies to later entrants. `programs/index.html`
-15. TIGP-SNHCC: 2027 fall application cycle dates. `programs/index.html`, `apply.html`
-16. IACS: current English-score requirements. `programs/index.html`
-17. Global Banking and Finance master's: language and entry path. `programs/index.html`
-18. International Undergraduate Program in Business Administration: whether it still admits. `programs/index.html`
-19. English-taught credit programs (ETP): current complete list. `programs/index.html`
+All 82 [TO VERIFY] markers were removed (0 remain). 39 were confirmed against official sources and now state the fact with its source; 43 were rewritten so that the page makes no unverified claim (including the 17 footer markers and the About-page note about markers).
 
-Admissions, costs, life, about
-20. Application fee amount. `apply.html`
-21. Round 2 program list (no Round 2 prospectus on the research date). `apply.html`
-22. Exchange-student headcount (official sources differ, so none is shown). `apply.html`
-23. NCCU scholarship amounts and quotas for the year. `costs.html`
-24. Number of colleges. `about.html`
-25. International degree, exchange and language-center student totals. `about.html`
+Main sources added: the AY 2027/28 admission brochure and the "Available programs for Round-2 Admission" sheet (both linked from admission.nccu.edu.tw/intladmission), the IMPIS admission and chair pages, IMES about, graduation and fee pages, the ICI graduation-requirements page, the Chinese Language Center (mandarin.nccu.edu.tw) course, fee and free-class pages, the IEP Mandarin page and OIC Post 828.
 
-Life at NCCU (added in v3)
-26. Reconciliation of undated overview figures (3000+ international students annually; 14%; 1,000+ / 800+) with dated OIC counts. `life/global-nccu.html`
-27. Year-by-year series for overseas Chinese, Mainland China and language-center students (not found). `life/global-nccu.html`
-28. A single official figure giving exact partner-university and country counts together. `life/global-nccu.html`
-29. Founding years of IMES, GCIT and TIGP-SNHCC. `life/global-nccu.html`
-30. IMAS 2003 origin wording, to confirm on the program site. `life/global-nccu.html`
-31. Official count of international or cultural clubs only. `life/campus-life.html`
-32. Whether free Mandarin modules for exchange students are still offered. `life/campus-life.html`
-33. Official travel time to Taipei Main Station and YouBike stations beside campus. `life/living-in-taipei.html`
-34. Name and address of the vegetarian buffet outside campus; addresses of the three student-recommended vegetarian restaurants. `life/living-in-taipei.html`
-35. Eligibility of international students on the Taipei City volunteer platform. `life/living-in-taipei.html`
-36. Whether the two-course service-learning requirement applies to international students on English-taught programs. `life/living-in-taipei.html`
-37. A 2025-2026 update of Jeffry Oktavianus's title. `life/alumni.html`
+Still unverified, so not stated: TIGP-SNHCC 2027 dates, GCIT credits for current entrants, IACS English-score rules, a 2027-specific IMPIS English standard (the program page is dated 2022), a single partner-university total, and a reconciled international-student headcount.
 
 ## Notes on v3
 

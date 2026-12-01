@@ -266,3 +266,101 @@ These photos are for an internal NCCU website-prototype proposal only and must n
 - `100.nccu.edu.tw` 百年校慶網站目前僅有標誌與標語圖，沒有可用的高解析校景或活動照片；`centennial.jpg` 改用政大人（myNCCU）官方相簿「NCCU 99th 校慶 // 開幕繞場」，並附政大新聞〈政大99週年校慶熱血沸騰〉作為相關出處。
 - `intl_students.jpg` 前景有活動橫幅，但是說明會現場紀實照片，不是後製海報或大量文字圖。
 - ICI、IMAS 官方網站上多數是帶大量文字的橫幅，因此 `ici.jpg`、`asia_pacific.jpg` 選的是少數沒有後製海報字的活動／課堂實拍。
+
+---
+
+## Added 2026-12-01: photos from official NCCU websites
+
+These photos come from articles published by the NCCU Office of International Cooperation (oic.nccu.edu.tw) and from the NCCU Chinese Language Center site (mandarin.nccu.edu.tw). Each was converted from WebP to JPEG and resized to at most 800px wide, under 300 KB. Each is shown on the site with descriptive alt text and a link to the source article.
+
+### story_edgar_imes.jpg
+
+- **Description (EN):** IMES student Edgar in front of Dah-Hsian Library
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15790
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/50eb80d0-7eb3-48e2-bf3d-df8fc548ca75.webp
+- **Saved:** 800 × 600 px, 116,390 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### story_sofia_imes.jpg
+
+- **Description (EN):** IMES student Sofia after studying at Dah-Hsian Library
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15790
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/5bd97b4f-54ec-4b1e-a4b8-7fbf1b91b4b5.webp
+- **Saved:** 800 × 600 px, 139,535 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### story_anamika_impis.jpg
+
+- **Description (EN):** IMPIS student Anamika Gayatri at the College of International Affairs building
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15797
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/940b537f-6c24-4e5e-8989-71123e3ab486.webp
+- **Saved:** 800 × 1421 px, 123,340 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### story_sofia_sandrim_imics.jpg
+
+- **Description (EN):** Portrait of IMICS alumna Sofia Sandrim
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15447
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/33b8bc11-9fc2-4ed7-acde-4a7050b186c7.webp
+- **Saved:** 800 × 800 px, 50,690 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### story_cherry_graduation.jpg
+
+- **Description (EN):** Cherry, NCCU computer science graduate from Myanmar, at graduation
+- **Source page URL:** https://oic.nccu.edu.tw/Post/16145
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/2cec12b2-e303-4d5b-90c3-3da0f395bdfb.webp
+- **Saved:** 800 × 599 px, 74,677 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### club_fair_acappella.jpg
+
+- **Description (EN):** A Cappella Club at the September 2025 club fair
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15567
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/4515e133-93aa-4e97-be48-126d90d29be2.webp
+- **Saved:** 800 × 449 px, 96,317 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### maokong_hike.jpg
+
+- **Description (EN):** Hikers at a viewpoint on the Maokong trail near NCCU
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15914
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/a538fb22-4608-4625-b96b-f29e00a66561.webp
+- **Saved:** 800 × 600 px, 90,269 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### atayal_yilan.jpg
+
+- **Description (EN):** OIC trip to an Atayal community in Datong Township, Yilan, October 2026
+- **Source page URL:** https://oic.nccu.edu.tw/Post/16209
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/618ff3d5-aacd-44f4-8d5b-fa2bccced550.jpeg
+- **Saved:** 800 × 533 px, 101,019 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### exchange_theo_museum.jpg
+
+- **Description (EN):** Exchange student Theo Viejo guiding at the National Taiwan Museum
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15591
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/d59823cd-5e75-445c-81c9-b72e13dad720.webp
+- **Saved:** 556 × 372 px, 30,295 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### oic_event_ruth.jpg
+
+- **Description (EN):** OIC exchange activity with Taiwanese schoolchildren
+- **Source page URL:** https://oic.nccu.edu.tw/Post/15796
+- **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/4da83d9f-f24f-4e7e-a11f-aca45b19efbb.webp
+- **Saved:** 800 × 533 px, 72,749 bytes
+- **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+### mandarin_clc_strip.jpg
+
+- **Description (EN):** Collage banner from the NCCU Chinese Language Center: students hiking, with teachers, at a speech contest, at calligraphy and in costume
+- **Source page URL:** https://mandarin.nccu.edu.tw/
+- **Direct image URL:** https://mandarin.nccu.edu.tw/images/BannerSub2.jpg
+- **Saved:** 1600 × 192 px, 87,082 bytes
+- **Rights:** NCCU Chinese Language Center.
+
+## Recompression of the original photos (2026-12-01)
+
+All earlier photos above were recompressed for the web: longest side 1280–1600 px (IMBA 2000 px), JPEG, each under 300 KB. File names and sources are unchanged; the dimensions and file sizes listed in the sections above describe the earlier full-size copies, which are kept in the backup folder prototype_v3_backup_20261201.
