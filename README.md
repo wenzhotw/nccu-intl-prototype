@@ -92,7 +92,7 @@ Sources: the OIC statistics on partner universities and international students c
 
 ## Content pass 3, 2026-12-01: nine-program grid and tuition on one basis
 
-- Homepage "Degrees taught entirely in English" grid now has nine equal cards (3 × 3): ICI, IMBA, IMPIS, IMAS, IDAS, IMICS, IMES, GCIT, TIGP-SNHCC, matching the Cashier's Office AY 115 list. IMAS and IDAS are separate. IMES, GCIT and TIGP-SNHCC link to their sections on programs/index. A homepage ItemList JSON-LD lists the same nine in the same order. IACS (◎, bilingual) is not one of the nine.
+- Homepage "Degrees taught entirely in English" grid shows all nine programs on the Cashier's Office AY 115 list in a 2-3-3 layout: ICI and IMBA as large featured cards; IMPIS, Asia-Pacific Studies (one card naming IMAS and IDAS, with a link to each) and IMICS; then IMES, GCIT and TIGP-SNHCC. Responsive: featured 2 → 1 columns, rows of three 3 → 2 → 1. IMES, GCIT and TIGP-SNHCC link to their sections on programs/index. A homepage ItemList JSON-LD lists the same nine in the same order. IACS (◎, bilingual) is not one of the nine.
 - Tuition: every program now shows its official AY 115 unit (per semester, per credit) plus an estimated total to graduate = base × standard semesters + credit fee × minimum credits, rounded to NT$1,000. Masters assume 4 semesters; ICI 8 semesters / 128 credits. IDAS and TIGP-SNHCC have no published standard length, so no total is estimated. JSON-LD offers carry the unit prices and, where estimated, the total.
 
 ## Notes on v3

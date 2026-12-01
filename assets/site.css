@@ -716,14 +716,21 @@ a.pname:hover { color: var(--red); }
 .costs-head .eyebrow { margin-bottom: .6rem; }
 .qa .people + .src, .qa .qa-photo + .people { margin-top: 1.4rem; }
 
-/* Nine-program grid (homepage) */
+/* Nine-program grid (homepage): 2 featured + 3 + 3 */
 .routes--nine .route { grid-column: span 4; }
-.routes--nine .route .abbr { font-size: clamp(2.2rem, 3.6vw, 3.6rem); }
-.routes--nine .route-body h3 { font-size: clamp(1.3rem, 1.8vw, 1.7rem); }
-@media (max-width: 980px) { .routes--nine .route { grid-column: span 4; } .routes--nine .route-body p { font-size: .9rem; } }
-@media (max-width: 760px) { .routes--nine .route { grid-column: span 6; } }
-@media (max-width: 520px) { .routes--nine .route { grid-column: span 12; } .routes--nine .route .photo { aspect-ratio: 16 / 9; } }
-@media (min-width: 521px) and (max-width: 760px) { .routes--nine .route:last-child { grid-column: span 12; } .routes--nine .route:last-child .photo { aspect-ratio: 16 / 9; } }
+.routes--nine .route--xl { grid-column: span 7; }
+.routes--nine .route--l { grid-column: span 5; }
+.routes--nine .route:not(.route--xl):not(.route--l) .abbr { font-size: clamp(2.2rem, 3.6vw, 3.6rem); }
+.routes--nine .route:not(.route--xl):not(.route--l) .route-body h3 { font-size: clamp(1.3rem, 1.8vw, 1.7rem); }
+.route--multi .stretch { color: inherit; text-decoration: none; }
+.route--multi .stretch::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.route--multi .sub { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 .4rem; font-size: .86rem; }
+.route--multi .sub a { color: var(--main); }
+.route--multi .sub a:hover { color: var(--red); }
+.route--multi .abbr small { display: block; font-size: .5em; letter-spacing: .02em; margin-top: .15em; }
+@media (max-width: 980px) { .routes--nine .route, .routes--nine .route--xl, .routes--nine .route--l { grid-column: span 6; } .routes--nine .route--xl .photo, .routes--nine .route--l .photo { height: clamp(240px, 40vw, 380px); } }
+@media (max-width: 640px) { .routes--nine .route, .routes--nine .route--xl, .routes--nine .route--l { grid-column: span 12; } .routes--nine .route--xl .photo, .routes--nine .route--l .photo { height: auto; aspect-ratio: 4 / 3; } }
+
 /* Estimated-total tuition table: keep columns readable; wrapper scrolls on small screens */
 .p-costs #cost table.money { min-width: 1040px; }
 .p-costs #cost table.money td:nth-child(6) { min-width: 150px; }
