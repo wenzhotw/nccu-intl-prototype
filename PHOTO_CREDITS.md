@@ -364,3 +364,35 @@ These photos come from articles published by the NCCU Office of International Co
 ## Recompression of the original photos (2026-12-01)
 
 All earlier photos above were recompressed for the web: longest side 1280–1600 px (IMBA 2000 px), JPEG, each under 300 KB. File names and sources are unchanged; the dimensions and file sizes listed in the sections above describe the earlier full-size copies, which are kept in the backup folder prototype_v3_backup_20261201.
+
+## Program-card photos added 2026-12-01 (homepage nine-program grid)
+
+Used with the project owner's go-ahead to use photos from nccu.edu.tw sites. Each resized and recompressed to JPEG under 300 KB.
+
+### idas.jpg
+- **Description (EN):** NCCU campus tower blocks (cropped from the IDAS site banner, text removed by cropping)
+- **Source page URL:** https://idas.nccu.edu.tw/
+- **Direct image URL:** https://idas.nccu.edu.tw/upload/88/ad/234/kv.png
+- **Saved:** 720 × 540 px, about 51 KB
+- **Rights:** NCCU IDAS.
+
+### imes.jpg
+- **Description (EN):** IMES students and corporate mentors, group photo
+- **Source page URL:** https://imes.nccu.edu.tw/
+- **Direct image URL:** https://imes.nccu.edu.tw/upload/92/doc/43279/A%20group%20photo%20of%20IMES%20students%20and%20corporate%20mentors%20.png
+- **Saved:** 865 × 575 px, about 111 KB
+- **Rights:** NCCU IMES.
+
+### gcit.jpg
+- **Description (EN):** GCIT students with a guest speaker in a lecture theatre
+- **Source page URL:** https://gcit.nccu.edu.tw/
+- **Direct image URL:** https://gcit.nccu.edu.tw/Upload/Editor/ (homepage slideshow image, webp)
+- **Saved:** 1200 × 675 px, about 168 KB
+- **Rights:** NCCU GCIT.
+
+### tigp_snhcc.jpg
+- **Description (EN):** College of Informatics students in an immersive digital art installation (2023 college visit)
+- **Source page URL:** https://coi.nccu.edu.tw/PageAlbum/Detail?fid=11740&id=2750
+- **Direct image URL:** https://coi.nccu.edu.tw/upload/78/album/2750/cover.jpg
+- **Saved:** 1200 × 676 px, about 156 KB
+- **Rights:** NCCU College of Informatics.

@@ -26,7 +26,7 @@
 
 ## Admissions
 - [How to apply](https://nccu-intl-prototype.example/apply.html): 2027 Round 2, 19 January to 4 March 2027
-- [Costs and scholarships](https://nccu-intl-prototype.example/costs.html)
+- [Costs and scholarships](https://nccu-intl-prototype.example/costs.html): official AY 115 fee units and estimated totals to graduate (master's about NT$199,000–422,000 over 2 years; ICI bachelor's about NT$398,000 over 4 years)
 - [FAQ](https://nccu-intl-prototype.example/faq.html)
 
 ## Life at NCCU
