@@ -5,14 +5,15 @@
 ## Key facts
 - Nine fully English-taught degrees: one bachelor's, six master's, two doctorates (AY 115 official list)
 - 2027 Round 2 applications: 19 January to 4 March 2027; TIGP-SNHCC applies via Academia Sinica, 1 November 2026 to 1 February 2027
-- University-wide English minimum for English-taught programs: CEFR B1 (TOEFL, IELTS or TOEIC only)
+- University-wide English minimum for English-taught programs: CEFR B1 (TOEFL, IELTS or TOEIC only); IMPIS requires B2
+- GCIT (Global Communication and Innovation Technology, est. February 2022) is fully English-taught; minimum 24 credits
 - 596 international degree-seeking students and 878 incoming exchange students in academic year 114 (2025); 373 partner universities in 2026; first partner Sungkyunkwan University, 1964
 
 ## Programs
 - [English-taught programs](https://nccu-intl-prototype.example/programs/): all nine degrees, with official links, including IMES, GCIT and TIGP-SNHCC summaries
 - [ICI / Bachelor Program in Global Studies](https://nccu-intl-prototype.example/programs/ici.html)
 - [IMBA](https://nccu-intl-prototype.example/programs/imba.html)
-- [IMPIS](https://nccu-intl-prototype.example/programs/impis.html): international studies; 2027 intake in Round 2 only
+- [IMPIS](https://nccu-intl-prototype.example/programs/impis.html): international studies, fully English-taught; English CEFR B2 (TOEFL iBT 88, IELTS 6.5, TOEIC 850); 2027 intake in Round 2 only
 - [IMAS and IDAS, Asia-Pacific studies](https://nccu-intl-prototype.example/programs/asia-pacific.html)
 - [IMICS](https://nccu-intl-prototype.example/programs/imics.html)
 

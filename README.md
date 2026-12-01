@@ -87,7 +87,8 @@ Sources: the OIC statistics on partner universities and international students c
 - Resolved: ICI IUP Mandarin conflict. IUP ended spring 2024 (OIC Post 828 and 1022); international degree students now take free credit Mandarin courses (OIC Post 1022; CLC notice, 13 Jul 2026). The ICI FAQ is outdated.
 - Pages updated: index (new quick answer), why-nccu (new section), life/global-nccu, programs/index, programs/ici, programs/impis, apply, faq, mandarin, international-relations, taiwan-studies, english-taught-masters, life/campus-life, about, llms.txt.
 - Not used (internal): agreement-level counts, ended or suspended agreements, per-partner ratios, anomaly notes and recommendations from the analysis deck, and the centennial narrative draft's wording.
-- Still open: a 2027 IMPIS English score (program page 2022 says B2; university minimum B1); GCIT course language (course map says bilingual, Round 2 list marks ★); exchange-by-country totals differ between the two decks, so only the order of leading countries is used. Rankings remain unused.
+- Confirmed by the team, 2026-12-01: IMPIS 2027 English requirement is CEFR B2 (TOEFL iBT 88 / IELTS 6.5 / TOEIC 850), and GCIT is fully English-taught. The side-by-side wording and caveats were removed.
+- Still open: exchange-by-country totals differ between the two decks, so only the order of leading countries is used. Rankings remain unused.
 
 ## Notes on v3
 
