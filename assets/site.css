@@ -522,7 +522,7 @@ a.pname:hover { color: var(--red); }
 .hist time { font-family: var(--serif); font-weight: 600; font-size: clamp(1.5rem, 2.6vw, 2.4rem); color: var(--main); line-height: 1; }
 .hist li.key time { color: var(--red); }
 .hist p { margin: 0 0 .3rem; max-width: 46em; }
-.hist a.s { font-size: .72rem; color: var(--muted); margin-right: 1em; }
+.hist a.s, .hist span.s { font-size: .72rem; color: var(--muted); margin-right: 1em; }
 .hist-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; height: clamp(220px, 32vw, 480px); margin-bottom: clamp(30px, 4vw, 60px); }
 
 /* Services */

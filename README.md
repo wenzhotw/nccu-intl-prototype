@@ -76,7 +76,18 @@ All 82 [TO VERIFY] markers were removed (0 remain). 39 were confirmed against of
 
 Main sources added: the AY 2027/28 admission brochure and the "Available programs for Round-2 Admission" sheet (both linked from admission.nccu.edu.tw/intladmission), the IMPIS admission and chair pages, IMES about, graduation and fee pages, the ICI graduation-requirements page, the Chinese Language Center (mandarin.nccu.edu.tw) course, fee and free-class pages, the IEP Mandarin page and OIC Post 828.
 
-Still unverified, so not stated: TIGP-SNHCC 2027 dates, GCIT credits for current entrants, IACS English-score rules, a 2027-specific IMPIS English standard (the program page is dated 2022), a single partner-university total, and a reconciled international-student headcount.
+At that point still unverified (most resolved in the second pass below): TIGP-SNHCC 2027 dates, GCIT credits for current entrants, IACS English-score rules, a 2027-specific IMPIS English standard (the program page is dated 2022), a single partner-university total, and a reconciled international-student headcount.
+
+## Content pass 2, 2026-12-01: team's official data folder
+
+Sources: the OIC statistics on partner universities and international students compiled for the centennial (October 2026, provided by the team, not published online), plus public pages found while checking them.
+
+- Filled: partner universities 373 in 2026 (364 by 2025, matching the public June 2026 OIC table), growth by year of first agreement, first partner Sungkyunkwan University 1964 (NCCU news, 12 Nov 2024); international degree-seeking students 250 (2004) to a 717 peak (2023) to 596 (2025), with top source countries; incoming exchange 34 (2000) to a record 878 (2025, incl. 158 from Mainland China); outgoing 853 peak (2018), 654 (2025).
+- Filled: TIGP 2027 applications 1 Nov 2026 to 1 Feb 2027, no fee (tigp.sinica.edu.tw); GCIT minimum 24 credits for AY 115 entrants (aca.nccu.edu.tw) and February 2022 start (course map); IACS TOEFL iBT 73 / IELTS 5.5 / TOEIC 650 (program PDF); university-wide B1 minimum, TOEFL/IELTS/TOEIC only, valid on 1 Sep 2027 (Round 1 prospectus PDF).
+- Resolved: ICI IUP Mandarin conflict. IUP ended spring 2024 (OIC Post 828 and 1022); international degree students now take free credit Mandarin courses (OIC Post 1022; CLC notice, 13 Jul 2026). The ICI FAQ is outdated.
+- Pages updated: index (new quick answer), why-nccu (new section), life/global-nccu, programs/index, programs/ici, programs/impis, apply, faq, mandarin, international-relations, taiwan-studies, english-taught-masters, life/campus-life, about, llms.txt.
+- Not used (internal): agreement-level counts, ended or suspended agreements, per-partner ratios, anomaly notes and recommendations from the analysis deck, and the centennial narrative draft's wording.
+- Still open: a 2027 IMPIS English score (program page 2022 says B2; university minimum B1); GCIT course language (course map says bilingual, Round 2 list marks ★); exchange-by-country totals differ between the two decks, so only the order of leading countries is used. Rankings remain unused.
 
 ## Notes on v3
 
