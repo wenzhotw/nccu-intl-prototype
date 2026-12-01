@@ -1,0 +1,27 @@
+# NCCU International: Study at National Chengchi University, Taipei
+
+> Prototype guide (not an official NCCU site) for international students considering National Chengchi University (NCCU), founded in 1927, in Taipei, Taiwan. Focus: nine fully English-taught degree programs. All facts link to official NCCU pages; program facts verified 2026-11-12; Life at NCCU facts verified 2026-11-13.
+
+## Programs
+- [English-taught programs](https://nccu-intl-prototype.example/programs/): all nine degrees, with official links
+- [ICI / Bachelor Program in Global Studies](https://nccu-intl-prototype.example/programs/ici.html)
+- [IMBA](https://nccu-intl-prototype.example/programs/imba.html)
+- [IMPIS](https://nccu-intl-prototype.example/programs/impis.html)
+- [IMAS and IDAS, Asia-Pacific studies](https://nccu-intl-prototype.example/programs/asia-pacific.html)
+- [IMICS](https://nccu-intl-prototype.example/programs/imics.html)
+
+## Admissions
+- [How to apply](https://nccu-intl-prototype.example/apply.html)
+- [Costs and scholarships](https://nccu-intl-prototype.example/costs.html)
+- [FAQ](https://nccu-intl-prototype.example/faq.html)
+
+## Life at NCCU
+- [Life at NCCU](https://nccu-intl-prototype.example/life/): hub for the five pages below
+- [Global NCCU](https://nccu-intl-prototype.example/life/global-nccu.html): international student numbers 2015-2025, partner network, history 1927-2027
+- [Student services](https://nccu-intl-prototype.example/life/student-services.html): visa and ARC, insurance, housing, orientation, work permits, OIC contacts
+- [Campus life](https://nccu-intl-prototype.example/life/campus-life.html): clubs, English-taught courses, Mandarin Studies Program fees, events, sport
+- [Living in Taipei](https://nccu-intl-prototype.example/life/living-in-taipei.html): transport, halal and vegetarian food, volunteering, cost of living
+- [International alumni](https://nccu-intl-prototype.example/life/alumni.html): six published alumni stories
+
+## Optional
+- [About NCCU](https://nccu-intl-prototype.example/about.html)
