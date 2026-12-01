@@ -478,3 +478,11 @@ Used with the project owner's go-ahead to use photos from nccu.edu.tw sites. Eac
 - **Direct image URL:** https://oic.nccu.edu.tw/Upload/FileManager/e2d8c90e-f8b8-4088-b843-0ae0fb8c0e7d.webp
 - **Saved:** 800 × 600 px, 46,025 bytes
 - **Rights:** NCCU Office of International Cooperation; used for this NCCU proposal with the project owner's go-ahead to use photos from nccu.edu.tw sites.
+
+## Site icons, 2026-12-01
+
+### assets/icons/ (favicon.ico, favicon-16.png, favicon-32.png, apple-touch-icon.png, icon-192.png, icon-512.png) and /favicon.ico
+
+- **Description (EN):** NCCU seal: silver plum blossom with 政 on navy, ring text "National Chengchi University Founded 1927". The 16/32/48 px icons are cropped to the blossom only, because the ring text is unreadable at that size; the 180/192/512 px icons use the full seal.
+- **Origin:** Supplied by the project owner (NCCU seal).
+- **Rights:** National Chengchi University emblem; used for this NCCU proposal with the project owner's go-ahead.
