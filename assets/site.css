@@ -614,7 +614,8 @@ a.pname:hover { color: var(--red); }
 @media (max-width: 960px) { .prog-body { grid-template-columns: minmax(0, 1fr); } }
 .hist li { grid-template-columns: clamp(110px, 16vw, 220px) minmax(0, 1fr); }
 @media (max-width: 600px) { .hist li { grid-template-columns: minmax(0, 1fr); gap: 6px; } }
-.photo--shade::after { background: linear-gradient(90deg, rgba(16,29,58,.62) 0%, rgba(16,29,58,.28) 55%, rgba(16,29,58,.05) 100%), linear-gradient(180deg, rgba(16,29,58,.30) 0%, rgba(16,29,58,.12) 34%, rgba(16,29,58,.84) 100%); }
+.photo--shade::after { background: linear-gradient(90deg, rgba(16,29,58,.42) 0%, rgba(16,29,58,.16) 55%, rgba(16,29,58,0) 100%), linear-gradient(180deg, rgba(16,29,58,.10) 0%, rgba(16,29,58,.04) 40%, rgba(16,29,58,.62) 100%); }
+.hero img, .life-hero img, .split-hero .photo img { filter: brightness(1.12) saturate(1.06); }
 .tile .photo--shade::after { background: linear-gradient(180deg, rgba(16,29,58,.30) 0%, rgba(16,29,58,.10) 40%, rgba(16,29,58,.88) 100%); }
 .hero h1, .life-hero h1, .hero .sub, .life-hero .lede { text-shadow: 0 1px 30px rgba(16,29,58,.45); }
 

@@ -486,3 +486,20 @@ Used with the project owner's go-ahead to use photos from nccu.edu.tw sites. Eac
 - **Description (EN):** NCCU seal: silver plum blossom with 政 on navy, ring text "National Chengchi University Founded 1927". The 16/32/48 px icons are cropped to the blossom only, because the ring text is unreadable at that size; the 180/192/512 px icons use the full seal.
 - **Origin:** Supplied by the project owner (NCCU seal).
 - **Rights:** National Chengchi University emblem; used for this NCCU proposal with the project owner's go-ahead.
+
+## Homepage hero, 2026-12-28: `hero_blue_sky_building.webp`
+
+Replaces `hero_campus.jpg` on the `index.html` hero only. `hero_campus.jpg` is unchanged and still used in the photo strip on `life/living-in-taipei.html`.
+
+### hero_blue_sky_building.webp
+
+- **Slot:** `index.html` hero
+- **Description:** 晴天時從下往上拍攝的政大校園高樓，背景是藍天，樓前有樹。
+- **Description (EN):** Tall NCCU campus building seen from below against a clear blue sky, with trees at its base.
+- **Dimensions (saved):** 1920 × 1280 px
+- **Original dimensions:** 3600 × 2400 px（已縮小）
+- **File size:** 297,358 bytes
+- **Source page URL:** https://www.nccu.edu.tw/
+- **Direct image URL:** https://www.nccu.edu.tw/var/file/0/1000/img/24/265601147.jpg
+- **License / rights note:** NCCU official site (www.nccu.edu.tw homepage), rights NCCU
+- **Verification:** WEBP (PIL verify OK), 1920×1280, RGB
