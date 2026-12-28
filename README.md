@@ -52,7 +52,8 @@ Other files: `assets/site.css`, `assets/site.js`, `llms.txt`, `robots.txt`, `sit
 
 | File | Credit shown | Used on |
 |---|---|---|
-| `assets/photos/hero_campus.jpg` | Photo: Yu tptw, CC BY-SA 4.0 | `index.html`, `life/living-in-taipei.html` |
+| `assets/photos/hero_blue_sky_building.webp` | Photo: NCCU | `index.html` hero |
+| `assets/photos/hero_campus.jpg` | Photo: Yu tptw, CC BY-SA 4.0 | `life/living-in-taipei.html` photo strip |
 | `assets/photos/campus_aerial.jpg` | Photo: Yu tptw, CC BY-SA 4.0 | `index.html`, `life/global-nccu.html`, `life/index.html` |
 | `assets/photos/campus_gate.jpg` | Photo: Yu tptw, CC BY-SA 4.0 | `life/index.html`, `life/living-in-taipei.html` |
 | `assets/photos/campus_2.jpg` | Photo: Yu tptw, CC BY-SA 4.0 | `life/index.html`, `life/living-in-taipei.html` |
